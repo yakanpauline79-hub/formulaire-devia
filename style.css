@@ -1,0 +1,144 @@
+*{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+}
+body{
+       background: #f1f1f1;
+       /* display: grid; */
+       justify-content: center;
+       min-height: 100vh;
+       width: 100%;
+       padding: 6rem;
+       margin: 0.5rem;
+       
+}
+.container {
+    background: #fff;
+    /* width: 16rem; */
+    /* max-width: 100%; */
+    display: grid;
+    border-radius: 0.4rem;
+    border: 50cm;
+    overflow: hidden;
+    box-shadow: 0 1rem 1rem rgba(0,0,0,0.1);
+}
+/* Section Formulaire */
+.submit {
+    grid: 1;
+    padding: 2rem;
+}
+h2 {
+    margin: 1rem 0;
+    font-size: 2rem;
+    
+}
+.subtitle {
+    font-size:1rem ;
+    font-style: normal;
+    color:#705c5c;
+    margin-bottom: 1rem;
+}
+.input-group {
+    display: grid;
+    gap: 0.5rem;
+}
+input {
+    width: 100%;
+    padding: 0.4rem;
+    margin: 4px 0;
+    border:0.1rem solid #ccc;
+    border-radius: 0.3rem;
+    font-size: 0.9rem;
+}
+button {
+    width:100% ;
+    background-color: #b90edb;
+    color: #fff;
+    padding: 0.4rem;
+    border-radius: 0.5rem;
+    border: #b90edb;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    transition: 0.3s;
+}
+button:hover {
+    background: #b90edb;
+}
+.social-login button {
+     margin-top: 0.5rem;
+     display: grid;
+     justify-content: center;
+     gap: 0.2rem;
+     background-color: #e8e6e6;
+     color: black;
+}
+footer {
+    display: grid;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+}
+span {
+    color: #b90edb;
+    cursor: pointer;
+}
+/* Section image viollete */
+.violet-section {
+    grid: 1;
+    background: linear-gradient(135deg,#b90edb,#630076);
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    position:relative;
+   
+}
+.violet-section .logo {
+    border-radius: 50%;
+    text-align: center;
+}
+.violet-section .logo h1 {
+    color: #fff;
+    font-size: 3rem;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Responsive */
+
+
+
+    @media screen and (min-width:768px) {
+   .violet-section {
+      display: flex;
+      
+    }
+   .violet-section {
+      padding: 4rem;
+   }
+
+}
+
+@media screen and (min-width:1280px) {
+ body {
+      display: flex;
+      flex-direction: row-reverse;
+    }
+   .violet-section {
+      padding: 7rem;
+   }
+}
+@media screen and (min-width:1400px) {
+ body {
+      display: flex;
+      flex-direction: row-reverse;
+    }
+   .violet-section {
+      padding: 7rem;
+   }
+}
