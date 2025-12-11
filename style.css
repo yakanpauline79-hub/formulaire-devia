@@ -4,6 +4,11 @@
         box-sizing: border-box;
         font-family: Arial, sans-serif;
 }
+
+:root {
+    --pramary-color:#f1f1f1;
+    --border-radius: ;
+}
 body{
        background: #f1f1f1;
        /* display: grid; */
@@ -12,6 +17,7 @@ body{
        width: 100%;
        padding: 6rem;
        margin: 0.5rem;
+       background: linear-gradient(135deg,#6110e4,#b42fcf);
        
 }
 .container {
@@ -89,25 +95,32 @@ span {
 }
 /* Section image viollete */
 .violet-section {
-    grid: 1;
-    background: linear-gradient(135deg,#b90edb,#630076);
     display: grid;
     justify-content: center;
     align-items: center;
     position:relative;
+    color: black;
+    
    
 }
-.violet-section .logo {
-    border-radius: 50%;
-    text-align: center;
-}
-.violet-section .logo h1 {
-    color: #fff;
-    font-size: 3rem;
+img {
+    width: 25rem;
+    height: 10rem;
+    border-radius: 2%;
     display: grid;
     justify-content: center;
     align-items: center;
 }
+.violet-section img {
+    width: 13rem;
+    height: 10rem;
+    
+} 
+.violet-section{
+    background-color: black;
+}
+
+
 
 /* Responsive */
 
