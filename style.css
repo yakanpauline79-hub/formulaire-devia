@@ -7,7 +7,7 @@
 
 :root {
     --pramary-color:#f1f1f1;
-    --border-radius: ;
+    --secondary-color:var(#ff00bbb0)
 }
 body{
        background: #f1f1f1;
@@ -60,18 +60,18 @@ input {
 }
 button {
     width:100% ;
-    background-color: #b90edb;
+    background-color: #2c282d;
     color: #fff;
     padding: 0.4rem;
     border-radius: 0.5rem;
-    border: #b90edb;
+    border: #070707;
     cursor: pointer;
     font-size: 0.9rem;
     margin-top: 0.5rem;
     transition: 0.3s;
 }
 button:hover {
-    background: #b90edb;
+    background: #1a191a;
 }
 .social-login button {
      margin-top: 0.5rem;
@@ -90,7 +90,7 @@ footer {
     padding: 0.5rem;
 }
 span {
-    color: #b90edb;
+    color: #252121;
     cursor: pointer;
 }
 /* Section image viollete */
